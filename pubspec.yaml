@@ -1,0 +1,52 @@
+name: exceliq
+description: Smart CGPA & GPA Analyzer - From Excel to Excellence.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.9
+  go_router: ^12.1.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  google_fonts: ^6.1.0
+  fl_chart: ^0.65.0
+  lottie: ^2.7.0
+  shimmer: ^3.0.0
+  uuid: ^4.2.2
+  intl: ^0.18.1
+  connectivity_plus: ^5.0.2
+  path_provider: ^2.1.1
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.2
+  cupertino_icons: ^1.0.6
+  
+  # For OCR image capture
+  image_picker: ^1.0.4
+  image_cropper: ^12.1.0
+
+  # For MongoDB backend
+  http: ^1.1.0
+
+  # For PDF Reporting
+  pdf: ^3.10.7
+  printing: ^5.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/
